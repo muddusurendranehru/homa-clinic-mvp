@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "HOMA Clinic - Achieve Metabolic Remission in 90 Days",
-  description: "Free Metabolic Self-Analyzer • WhatsApp Support • Gachibowli, Hyderabad. Doctor-Led Treatment with 32+ Years Experience.",
+  title: "Dr. Muddu Surendra Nehru – Metabolic Remission Program",
+  description: "Achieve Metabolic Remission in 90 Days — Not Just Manage It. Free Metabolic Self-Analyzer • WhatsApp Support • Gachibowli, Hyderabad. Doctor-Led Treatment with 32+ Years Experience.",
 };
 
 export default function RootLayout({

@@ -8,6 +8,14 @@ export default function Home() {
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-emerald-50 to-blue-50 py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center">
+          <div className="mb-6">
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-800 mb-2">
+              Dr. Muddu Surendra Nehru
+            </h2>
+            <p className="text-lg md:text-xl text-gray-600 mb-4">
+              Metabolic Remission Program
+            </p>
+          </div>
           <span className="inline-block bg-emerald-500 text-white text-sm font-semibold px-4 py-2 rounded-full mb-6">
             Remission in 90 Days!
           </span>
@@ -79,7 +87,7 @@ export default function Home() {
       {/* Dashboard Preview */}
       <section className="bg-gradient-to-r from-blue-50 to-emerald-50 py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-6xl mx-auto text-center">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">HOMA Dashboard</h2>
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Metabolic Dashboard</h2>
           <p className="text-xl text-gray-600 mb-20 max-w-2xl mx-auto">
             Track your progress in real-time with our intuitive dashboard
           </p>
